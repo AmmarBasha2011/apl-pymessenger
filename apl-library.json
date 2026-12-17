@@ -1,0 +1,20 @@
+{
+  "name": "pymessenger",
+  "package": "pymessenger",
+  "version": "1.0.0",
+  "title": "مكتبة pymessenger للغة APL",
+  "description": "مكتبة pymessenger للغة APL. كلمات عربية للغة APL تلف حزمة pymessenger.",
+  "entry": "pymessenger_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymessenger"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymessenger"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymessenger"
+}
